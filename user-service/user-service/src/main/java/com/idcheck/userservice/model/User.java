@@ -1,38 +1,33 @@
 package com.idcheck.userservice.model;
 
+import jakarta.persistence.*;
+import lombok.AllArgsConstructor;
+import lombok.Builder;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+
+@Entity
+@Table(name = "utilisateur")
+@Data
+@Builder // AJOUTEZ CETTE LIGNE
+@NoArgsConstructor
+@AllArgsConstructor
 public class User {
-
-    private Long idUtilisateur;
+    
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    @Column(name = "idUtilisateur")
+    private Long id;
+    
+    @Column(name = "nom")
     private String nom;
+    
+    @Column(name = "email", unique = true, nullable = false)
     private String email;
+    
+    @Column(name = "mot_de_passe", nullable = false)
     private String motDePasse;
-    private Long roleId;
-
-    // Constructeur vide
-    public User() {}
-
-    // Constructeur avec tous les champs
-    public User(Long idUtilisateur, String nom, String email, String motDePasse, Long roleId) {
-        this.idUtilisateur = idUtilisateur;
-        this.nom = nom;
-        this.email = email;
-        this.motDePasse = motDePasse;
-        this.roleId = roleId;
-    }
-
-    // Getters et Setters
-    public Long getIdUtilisateur() { return idUtilisateur; }
-    public void setIdUtilisateur(Long idUtilisateur) { this.idUtilisateur = idUtilisateur; }
-
-    public String getNom() { return nom; }
-    public void setNom(String nom) { this.nom = nom; }
-
-    public String getEmail() { return email; }
-    public void setEmail(String email) { this.email = email; }
-
-    public String getMotDePasse() { return motDePasse; }
-    public void setMotDePasse(String motDePasse) { this.motDePasse = motDePasse; }
-
-    public Long getRoleId() { return roleId; }
-    public void setRoleId(Long roleId) { this.roleId = roleId; }
+    
+    @Column(name = "role", nullable = false)
+    private String role;
 }
