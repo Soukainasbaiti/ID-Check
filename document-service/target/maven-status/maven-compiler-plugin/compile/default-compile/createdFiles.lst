@@ -1,6 +1,0 @@
-com\idcheck\document\entity\Document$DocumentBuilder.class
-com\idcheck\document\entity\VerificationStatus.class
-com\idcheck\document\DocumentServiceApplication.class
-com\idcheck\document\entity\Document.class
-com\idcheck\document\entity\DocumentType.class
-com\idcheck\document\repository\DocumentRepository.class
