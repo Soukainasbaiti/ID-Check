@@ -1,8 +1,32 @@
-"# ID-Check - Système de Vérification d'Identité
+
+# 🛡️ ID-Check - Plateforme de Vérification d'Identité
+
+> **Système complet de vérification d'authenticité des documents officiels marocains**
+
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+![Microservices](https://img.shields.io/badge/Microservices-FF6F61?style=for-the-badge)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+
+## 🎯 Overview
+Solution microservices complète pour la validation sécurisée des documents d'identité, intégrant :
+- **Upload & stockage sécurisé** des documents
+- **Extraction OCR** des données textuelles
+- **Analyse intelligente** pour détecter les fraudes
+- **Dashboard admin** avec monitoring en temps réel
+
+## 📊 Features
+✅ **Authentification JWT sécurisée**  
+✅ **Architecture microservices scalable**  
+✅ **Upload de documents avec validation**  
+✅ **Extraction OCR via Tesseract**  
+✅ **API Gateway avec load balancing**  
+✅ **Frontend Angular 19 moderne**  
+✅ **Base de données MySQL relationnelle**  
 
 ## Architecture Microservices
 
-```
 ┌─────────────────────────────────────────────────────────────────────────┐
 │                         Frontend Angular (4200)                          │
 └─────────────────────────────────────────────────────────────────────────┘
@@ -33,6 +57,7 @@
                     └───────────────────────────────┘
 ```
 
+
 ## Services
 
 | Service | Port | Description |
@@ -57,8 +82,6 @@
 ### 1. Base de données
 ```sql
 CREATE DATABASE verification_identite;
-```
-Importer le schéma SQL fourni.
 
 ### 2. Backend (Microservices)
 
@@ -132,5 +155,23 @@ ID-Check/
 ├── verification-service/     # Service vérification + OCR
 ├── frontend/                 # Application Angular
 └── README.md
-```" 
-# ID-Check
+
+## 📸 Screenshots
+Login Page
+<img width="1907" height="905" alt="scren1" src="https://github.com/user-attachments/assets/19a8f03b-e394-431e-9b18-c568b28537fb" />
+Dashboard page
+<img width="972" height="515" alt="scren2" src="https://github.com/user-attachments/assets/11d2968e-8562-445a-ba39-fe3f5a769213" />
+Upload page
+<img width="975" height="541" alt="screen3" src="https://github.com/user-attachments/assets/a1fbdf7c-a6a3-41cb-be04-f17c6d2af5fa" />
+Verification Page
+<img width="971" height="537" alt="screen4" src="https://github.com/user-attachments/assets/3a8d44eb-bc9c-4f69-8c38-767748fd7abb" />
+
+## 👩‍💻 Développeuse
+**Soukaina Sbaiti** - Étudiante ingénieure en informatique à l'EMSI  
+🔗 LinkedIn : https://www.linkedin.com/in/sbaiti-soukaina-a4a0ab2a2/
+🐙 GitHub : https://github.com/Soukainasbaiti 
+📧 Contact : sbaitisoukaina15@gmail.com
+
+## 📄 License
+Projet académique développé dans le cadre du diplôme d'ingénieur à l'EMSI.
+© 2025
